@@ -45,9 +45,11 @@ public class JournalEntryController {
 		return journalEntryService.findById(myId).orElse(null);
 	}
 
+	// delete journal by id
 	@DeleteMapping("/id/{myId}")
-	public JournalEntry deleteJournalEntryById(@PathVariable Long myId) {
-		return null;
+	public void deleteJournalEntryById(@PathVariable String myId) {
+		journalEntryService.deleteById(myId);
+		return;
 	}
 
 }

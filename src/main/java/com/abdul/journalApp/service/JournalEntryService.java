@@ -27,4 +27,9 @@ public class JournalEntryService {
     return journalEntryRepository.findById(myId);
     }
 
+    public void deleteById(String myId) {
+        journalEntryRepository.deleteById(myId);
+        return;
+    }
+
 }
