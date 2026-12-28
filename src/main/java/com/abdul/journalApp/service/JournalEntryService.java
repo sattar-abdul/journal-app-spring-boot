@@ -1,4 +1,7 @@
-package com.abdul.journalApp.services;
+package com.abdul.journalApp.service;
+
+import java.util.List;
+import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
@@ -14,6 +17,14 @@ public class JournalEntryService {
 
     public JournalEntry saveEntry(JournalEntry journalEntry) {
         return journalEntryRepository.save(journalEntry);
+    }
+
+    public List<JournalEntry> getAllEntry() {
+        return journalEntryRepository.findAll();
+    }
+
+    public Optional<JournalEntry> findById(String myId) {
+    return journalEntryRepository.findById(myId);
     }
 
 }

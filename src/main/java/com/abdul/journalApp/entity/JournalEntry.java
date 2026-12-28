@@ -1,7 +1,8 @@
 package com.abdul.journalApp.entity;
 
-import java.util.Date;
+import java.time.LocalDate;
 
+import org.bson.types.ObjectId;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
@@ -15,7 +16,7 @@ public class JournalEntry {
 
 	private String content;
 
-	private Date date;
+	private LocalDate date;
 
 	// getters and setters
 	public String getId() {
@@ -42,12 +43,12 @@ public class JournalEntry {
 		this.content = content;
 	}
 
-	public Date getdate() {
+	public LocalDate getdate() {
 		return date;
 	}
 
-	public void setdate(Date date) {
-		this.date = date;
+	public void setdate() {
+		this.date = LocalDate.now();
 	}
 
 }
