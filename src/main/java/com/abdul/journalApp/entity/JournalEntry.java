@@ -1,6 +1,6 @@
 package com.abdul.journalApp.entity;
 
-import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 import org.bson.types.ObjectId;
 import org.springframework.data.annotation.Id;
@@ -16,7 +16,7 @@ public class JournalEntry {
 
 	private String content;
 
-	private LocalDate date;
+	private LocalDateTime date = LocalDateTime.now();
 
 	// getters and setters
 	public String getId() {
@@ -43,12 +43,12 @@ public class JournalEntry {
 		this.content = content;
 	}
 
-	public LocalDate getdate() {
+	public LocalDateTime getdate() {
 		return date;
 	}
 
 	public void setdate() {
-		this.date = LocalDate.now();
+		this.date = LocalDateTime.now();
 	}
 
 }
